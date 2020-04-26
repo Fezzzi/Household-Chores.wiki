@@ -9,4 +9,4 @@
 
 ## Pages
 
-- [Packages](/Packages)
+- [Packages](https://github.com/Fezzzi/Household-Chores/wiki/Packages)
