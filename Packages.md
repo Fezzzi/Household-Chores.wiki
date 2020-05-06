@@ -13,7 +13,7 @@ CLI utility to enforce same coding standards to be used by all team crew. [Web](
 Provides API for session history managing, navigation or state persisting between sessions. [Web](https://www.npmjs.com/package/history)
 
 ### intl
-Enables using internationalisation API on Safari and other currently unsupported devices. [Web](hhttps://www.npmjs.com/package/intl)
+Enables using internationalisation API on Safari and other currently unsupported devices. [Web](https://www.npmjs.com/package/intl)
 
 ### mocha
 Testing framework. Used for unit testing and included as a part of testing pipeline before development. [Web](https://mochajs.org/)
